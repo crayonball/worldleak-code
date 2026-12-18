@@ -1,6 +1,6 @@
 # WorldLeak and WorldRepair
 
-Code for *What Does It Mean to Unlearn? Indistinguishability and Admissibility*. Results are reported in the paper.
+Code for *Behavioral Requirements for LLM Unlearning: Indistinguishability and Admissibility*. Results are reported in the paper.
 
 ## Setup
 
